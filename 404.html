@@ -6,24 +6,41 @@
     <meta name="robots" content="noindex" />
     <meta name="description" content="Le tue piante, cosa fare oggi e perché." />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="theme-color" content="#10130E" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
     <meta name="apple-mobile-web-app-title" content="Bonsai" />
     <link rel="manifest" href="/bonsai-prova/manifest.json" />
     <link rel="apple-touch-icon" href="/bonsai-prova/icona-180.png" />
     <style>
-      html, body { height: 100%; margin: 0; background: #fff; overscroll-behavior: none; }
+      :root {
+        color-scheme: dark;
+        --ink: #eff0e6; --tenue: #c3c7b2; --sfondo: #10130e; --luce: radial-gradient(circle at 100% 0, #33421f, #10130e 55%);
+        --velo: #20251b; --quieto: #363d2d; --linea: #3a4131; --su: #bed47f; --nsu: #161a10; --errore: #ffab98;
+      }
+      [data-tema="chiaro"] {
+        color-scheme: light;
+        --ink: #1a2013; --tenue: #505944; --sfondo: #f3f5ee; --luce: none;
+        --velo: #e4e9d9; --quieto: #d8dfca; --linea: #cdd4bf; --su: #3f5a1e; --nsu: #ffffff; --errore: #a3180f;
+      }
+      .sfumata {
+        position: absolute; inset: 0; margin: auto; height: 100%; aspect-ratio: 4 / 5; max-width: 100%; object-fit: cover; filter: saturate(.92) brightness(.92);
+        -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent), linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent);
+        mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent), linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent);
+        -webkit-mask-composite: source-in; mask-composite: intersect;
+      }
+      html, body { height: 100%; margin: 0; background: #10130e; overscroll-behavior: none; }
       body { overflow: hidden; }
       #root { display: flex; height: 100dvh; max-width: 480px; margin: 0 auto; }
       .ruota { transition: transform .45s cubic-bezier(.2,.8,.2,1); }
       .ruota.presa { transition: none; }
       @media (prefers-reduced-motion: reduce) { .ruota { transition: none; } }
       svg:focus:not(:focus-visible) { outline: none; }
-      :focus-visible { outline: 3px solid #1c1420; outline-offset: 2px; }
+      :focus-visible { outline: 3px solid var(--su); outline-offset: 2px; }
     </style>
   <link rel="icon" href="/bonsai-prova/favicon.ico"/></head>
   <body>
     <noscript>Per usare Bonsai serve JavaScript.</noscript>
     <div id="root"></div>
-  <script src="/bonsai-prova/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/__common-fc6b5170395587b13df68cfcb8c07a6a.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/entry-e3104b1a9215e658926c262d42ad4741.js" defer></script>
+  <script src="/bonsai-prova/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/__common-17f014762343293b7f269f6cdfa07d8a.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/entry-f43bce4bf7e02348a872024101453805.js" defer></script>
 </body>
 </html>
