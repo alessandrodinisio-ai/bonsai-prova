@@ -14,12 +14,16 @@
       html, body { height: 100%; margin: 0; background: #fff; overscroll-behavior: none; }
       body { overflow: hidden; }
       #root { display: flex; height: 100dvh; max-width: 480px; margin: 0 auto; }
+      .ruota { transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+      .ruota.presa { transition: none; }
+      @media (prefers-reduced-motion: reduce) { .ruota { transition: none; } }
+      svg:focus:not(:focus-visible) { outline: none; }
       :focus-visible { outline: 3px solid #1c1420; outline-offset: 2px; }
     </style>
   <link rel="icon" href="/bonsai-prova/favicon.ico"/></head>
   <body>
     <noscript>Per usare Bonsai serve JavaScript.</noscript>
     <div id="root"></div>
-  <script src="/bonsai-prova/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/__common-2a4e7cb489f019bbd98840d93e2cfebd.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/entry-ddd357cd4ee872ef2bc4129c35672eb3.js" defer></script>
+  <script src="/bonsai-prova/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/__common-fc6b5170395587b13df68cfcb8c07a6a.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/entry-e3104b1a9215e658926c262d42ad4741.js" defer></script>
 </body>
 </html>
