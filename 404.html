@@ -6,38 +6,34 @@
     <meta name="robots" content="noindex" />
     <meta name="description" content="Le tue piante, cosa fare oggi e perché." />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#F1ECDF" />
+    <meta name="theme-color" content="#FAF8F2" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Bonsai" />
     <link rel="manifest" href="/bonsai-prova/manifest.json" />
     <link rel="apple-touch-icon" href="/bonsai-prova/icona-180.png" />
     <style>
-      @font-face { font-family: Titolo; src: url("/bonsai-prova/caratteri/titolo.woff2") format("woff2"); font-display: swap; }
-      @font-face { font-family: Testo; src: url("/bonsai-prova/caratteri/testo.woff2") format("woff2"); font-display: swap; }
-      @font-face { font-family: Forte; src: url("/bonsai-prova/caratteri/forte.woff2") format("woff2"); font-display: swap; }
+      /* Caratteri variabili: il peso dichiarato qui è quello che si vede. */
+      @font-face { font-family: Titolo; src: url("/bonsai-prova/caratteri/titolo.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+      @font-face { font-family: Testo; src: url("/bonsai-prova/caratteri/testo.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+      @font-face { font-family: Forte; src: url("/bonsai-prova/caratteri/testo.woff2") format("woff2"); font-weight: 600; font-display: swap; }
       :root {
         color-scheme: light;
-        --ink: #25302a; --tenue: #53594f; --sfondo: #f1ecdf; --velo: #f8f4ea; --quieto: #e5dfce; --linea: #cdc7b5;
-        --su: #1f3a2d; --nsu: #f1ecdf; --errore: #8f2a1d; --cotto: #a54c2d; --muschio: #53634c; --foglia: #a9b48c;
-        --washi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.02 .11' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .2 0 0 0 1.5 -.72'/%3E%3C/filter%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .27 0 0 0 0 .2 0 0 0 .9 -.42'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23a)' opacity='.09'/%3E%3Crect width='420' height='420' filter='url(%23b)' opacity='.35'/%3E%3C/svg%3E");
+        --ink: #24271f; --titolo: #33472b; --tenue: #5b5f53; --sfondo: #faf8f2; --velo: #ffffff; --quieto: #ebe7db; --linea: #dcd6c6;
+        --su: #3b5530; --nsu: #ffffff; --errore: #902c28; --cotto: #a5492b; --muschio: #4a6741; --foglia: #92b67c; --scelto: #f0f6eb;
       }
-      /* La foto come stampa a un solo inchiostro verde. Con .col torna a colori. */
-      .stampa { position: absolute; inset: 0; overflow: hidden; isolation: isolate; background: #e9e3d2; }
-      .stampa img { display: block; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.18) brightness(1.12); mix-blend-mode: multiply; transition: filter .9s; }
-      .stampa::after { content: ""; position: absolute; inset: 0; background: #1d4632; mix-blend-mode: lighten; pointer-events: none; transition: opacity .9s; }
-      .stampa.col img { filter: none; mix-blend-mode: normal; }
-      .stampa.col::after { opacity: 0; }
-      html, body { height: 100%; margin: 0; background: var(--washi), var(--sfondo); overscroll-behavior: none; }
+      .stampa { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; background: var(--quieto); }
+      .stampa img { display: block; width: 100%; height: 100%; object-fit: cover; }
+      html, body { height: 100%; margin: 0; background: var(--sfondo); overscroll-behavior: none; }
       body { overflow: hidden; }
       #root { display: flex; height: 100dvh; }
       @media (prefers-reduced-motion: reduce) { *, *::after { transition: none !important; } }
       svg:focus:not(:focus-visible) { outline: none; }
-      :focus-visible { outline: 2px solid var(--cotto); outline-offset: 2px; }
+      :focus-visible { outline: 3px solid #2b5a78; outline-offset: 2px; }
     </style>
   <link rel="icon" href="/bonsai-prova/favicon.ico"/></head>
   <body>
     <noscript>Per usare Bonsai serve JavaScript.</noscript>
     <div id="root"></div>
-  <script src="/bonsai-prova/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/__common-8e7dabab31ad29b4fb7fb82cd8ff54c2.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/entry-127779f011b8dcc1e05b230c85d3faa1.js" defer></script>
+  <script src="/bonsai-prova/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/__common-75532773933c0475306a6cf87baf7b3e.js" defer></script><script src="/bonsai-prova/_expo/static/js/web/entry-61e21684273a1ba791c64c10e869c1a4.js" defer></script>
 </body>
 </html>
